@@ -1,3 +1,8 @@
+> !CAUTION
+> This repo has been archived as of 28th July 2026. This was a temporary repo created as part of the migration of [search-analytics](https://github.com/alphagov/search-analytics) into [search-api](https://github.com/alphagov/search-api). The code that fetches GA4 analytics data into search-api now lives within search-api itself.
+
+---
+
 # Search Analytics GA4
 
 ## Overview
